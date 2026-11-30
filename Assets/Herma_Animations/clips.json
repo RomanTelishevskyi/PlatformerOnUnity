@@ -1,0 +1,558 @@
+{
+  "fps": 24,
+  "ppu": 128,
+  "pivotY": 0.0625,
+  "clips": [
+    {
+      "name": "Idle",
+      "loop": true,
+      "frames": 8,
+      "ticks": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "seconds": 3.0,
+      "events": [],
+      "loopStart": -1,
+      "loopEnd": -1,
+      "moveSpeed": 0.0
+    },
+    {
+      "name": "IdleBreak",
+      "loop": false,
+      "frames": 6,
+      "ticks": [
+        4,
+        4,
+        16,
+        5,
+        4,
+        2
+      ],
+      "seconds": 1.458,
+      "events": [],
+      "loopStart": -1,
+      "loopEnd": -1,
+      "moveSpeed": 0.0
+    },
+    {
+      "name": "Walk",
+      "loop": true,
+      "frames": 12,
+      "ticks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "seconds": 1.0,
+      "events": [
+        {
+          "frame": 0,
+          "function": "OnFootstep"
+        },
+        {
+          "frame": 6,
+          "function": "OnFootstep"
+        }
+      ],
+      "loopStart": -1,
+      "loopEnd": -1,
+      "moveSpeed": 1.013
+    },
+    {
+      "name": "Run",
+      "loop": true,
+      "frames": 8,
+      "ticks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "seconds": 0.667,
+      "events": [
+        {
+          "frame": 0,
+          "function": "OnFootstep"
+        },
+        {
+          "frame": 4,
+          "function": "OnFootstep"
+        }
+      ],
+      "loopStart": -1,
+      "loopEnd": -1,
+      "moveSpeed": 2.426
+    },
+    {
+      "name": "Jump",
+      "loop": false,
+      "frames": 3,
+      "ticks": [
+        2,
+        4,
+        2
+      ],
+      "seconds": 0.333,
+      "events": [],
+      "loopStart": -1,
+      "loopEnd": -1,
+      "moveSpeed": 0.0
+    },
+    {
+      "name": "JumpToFall",
+      "loop": false,
+      "frames": 3,
+      "ticks": [
+        3,
+        3,
+        2
+      ],
+      "seconds": 0.333,
+      "events": [],
+      "loopStart": -1,
+      "loopEnd": -1,
+      "moveSpeed": 0.0
+    },
+    {
+      "name": "Fall",
+      "loop": true,
+      "frames": 4,
+      "ticks": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "seconds": 0.5,
+      "events": [],
+      "loopStart": -1,
+      "loopEnd": -1,
+      "moveSpeed": 0.0
+    },
+    {
+      "name": "Landing",
+      "loop": false,
+      "frames": 5,
+      "ticks": [
+        2,
+        3,
+        2,
+        2,
+        2
+      ],
+      "seconds": 0.458,
+      "events": [
+        {
+          "frame": 1,
+          "function": "OnFootstep"
+        }
+      ],
+      "loopStart": -1,
+      "loopEnd": -1,
+      "moveSpeed": 0.0
+    },
+    {
+      "name": "DoubleJump",
+      "loop": false,
+      "frames": 9,
+      "ticks": [
+        2,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2,
+        3,
+        2
+      ],
+      "seconds": 0.625,
+      "events": [
+        {
+          "frame": 7,
+          "function": "OnHit"
+        }
+      ],
+      "loopStart": -1,
+      "loopEnd": -1,
+      "moveSpeed": 0.0
+    },
+    {
+      "name": "Crouch",
+      "loop": false,
+      "frames": 3,
+      "ticks": [
+        2,
+        2,
+        2
+      ],
+      "seconds": 0.25,
+      "events": [],
+      "loopStart": -1,
+      "loopEnd": -1,
+      "moveSpeed": 0.0
+    },
+    {
+      "name": "Slide",
+      "loop": false,
+      "frames": 9,
+      "ticks": [
+        2,
+        2,
+        2,
+        4,
+        4,
+        3,
+        3,
+        3,
+        2
+      ],
+      "seconds": 1.042,
+      "events": [
+        {
+          "frame": 2,
+          "function": "OnFootstep"
+        }
+      ],
+      "loopStart": 3,
+      "loopEnd": 4,
+      "moveSpeed": 0.0
+    },
+    {
+      "name": "Dash",
+      "loop": false,
+      "frames": 8,
+      "ticks": [
+        1,
+        2,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "seconds": 0.708,
+      "events": [],
+      "loopStart": 2,
+      "loopEnd": 3,
+      "moveSpeed": 0.0
+    },
+    {
+      "name": "TurnAround",
+      "loop": false,
+      "frames": 4,
+      "ticks": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "seconds": 0.333,
+      "events": [],
+      "loopStart": -1,
+      "loopEnd": -1,
+      "moveSpeed": 0.0
+    },
+    {
+      "name": "QuickAttack",
+      "loop": false,
+      "frames": 10,
+      "ticks": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        2
+      ],
+      "seconds": 0.875,
+      "events": [
+        {
+          "frame": 2,
+          "function": "OnHit"
+        },
+        {
+          "frame": 5,
+          "function": "OnHit"
+        }
+      ],
+      "loopStart": -1,
+      "loopEnd": -1,
+      "moveSpeed": 0.0
+    },
+    {
+      "name": "NormalAttack",
+      "loop": false,
+      "frames": 10,
+      "ticks": [
+        2,
+        2,
+        2,
+        3,
+        2,
+        3,
+        3,
+        2,
+        3,
+        2
+      ],
+      "seconds": 1.0,
+      "events": [
+        {
+          "frame": 2,
+          "function": "OnHit"
+        },
+        {
+          "frame": 5,
+          "function": "OnHit"
+        }
+      ],
+      "loopStart": -1,
+      "loopEnd": -1,
+      "moveSpeed": 0.0
+    },
+    {
+      "name": "StrongAttack",
+      "loop": false,
+      "frames": 11,
+      "ticks": [
+        3,
+        3,
+        1,
+        1,
+        1,
+        4,
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "seconds": 1.0,
+      "events": [
+        {
+          "frame": 5,
+          "function": "OnHit"
+        },
+        {
+          "frame": 8,
+          "function": "OnFootstep"
+        }
+      ],
+      "loopStart": -1,
+      "loopEnd": -1,
+      "moveSpeed": 0.0
+    },
+    {
+      "name": "AirAttack",
+      "loop": false,
+      "frames": 6,
+      "ticks": [
+        2,
+        1,
+        3,
+        3,
+        3,
+        2
+      ],
+      "seconds": 0.583,
+      "events": [
+        {
+          "frame": 2,
+          "function": "OnHit"
+        }
+      ],
+      "loopStart": -1,
+      "loopEnd": -1,
+      "moveSpeed": 0.0
+    },
+    {
+      "name": "PushKick",
+      "loop": false,
+      "frames": 6,
+      "ticks": [
+        2,
+        1,
+        2,
+        2,
+        3,
+        2
+      ],
+      "seconds": 0.5,
+      "events": [
+        {
+          "frame": 2,
+          "function": "OnHit"
+        }
+      ],
+      "loopStart": -1,
+      "loopEnd": -1,
+      "moveSpeed": 0.0
+    },
+    {
+      "name": "Block",
+      "loop": false,
+      "frames": 3,
+      "ticks": [
+        2,
+        2,
+        2
+      ],
+      "seconds": 0.25,
+      "events": [],
+      "loopStart": -1,
+      "loopEnd": -1,
+      "moveSpeed": 0.0
+    },
+    {
+      "name": "BlockHit",
+      "loop": false,
+      "frames": 4,
+      "ticks": [
+        1,
+        3,
+        3,
+        2
+      ],
+      "seconds": 0.375,
+      "events": [],
+      "loopStart": -1,
+      "loopEnd": -1,
+      "moveSpeed": 0.0
+    },
+    {
+      "name": "Hurt",
+      "loop": false,
+      "frames": 5,
+      "ticks": [
+        1,
+        3,
+        3,
+        3,
+        2
+      ],
+      "seconds": 0.5,
+      "events": [],
+      "loopStart": -1,
+      "loopEnd": -1,
+      "moveSpeed": 0.0
+    },
+    {
+      "name": "Death",
+      "loop": false,
+      "frames": 22,
+      "ticks": [
+        1,
+        3,
+        3,
+        3,
+        4,
+        3,
+        3,
+        2,
+        4,
+        2,
+        3,
+        2,
+        2,
+        5,
+        2,
+        2,
+        3,
+        2,
+        2,
+        8,
+        6,
+        2
+      ],
+      "seconds": 2.792,
+      "events": [
+        {
+          "frame": 7,
+          "function": "OnFootstep"
+        },
+        {
+          "frame": 18,
+          "function": "OnHit"
+        }
+      ],
+      "loopStart": -1,
+      "loopEnd": -1,
+      "moveSpeed": 0.0
+    },
+    {
+      "name": "Interact",
+      "loop": false,
+      "frames": 13,
+      "ticks": [
+        3,
+        3,
+        2,
+        2,
+        4,
+        2,
+        2,
+        3,
+        2,
+        3,
+        3,
+        3,
+        2
+      ],
+      "seconds": 1.417,
+      "events": [],
+      "loopStart": 2,
+      "loopEnd": 7,
+      "moveSpeed": 0.0
+    },
+    {
+      "name": "Victory",
+      "loop": false,
+      "frames": 12,
+      "ticks": [
+        9,
+        6,
+        2,
+        2,
+        7,
+        2,
+        2,
+        2,
+        2,
+        2,
+        5,
+        2
+      ],
+      "seconds": 1.792,
+      "events": [],
+      "loopStart": -1,
+      "loopEnd": -1,
+      "moveSpeed": 0.0
+    }
+  ]
+}
