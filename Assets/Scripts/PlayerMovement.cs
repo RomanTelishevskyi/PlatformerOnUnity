@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class PlayerBovement : MonoBehaviour
 {
-
+    public int health = 5;
     public float jumpForce = 0f;
     public float moveSpeed = 0f;
     public Transform GroundCheck;
@@ -26,7 +26,7 @@ public class PlayerBovement : MonoBehaviour
         animator.SetBool("IsGrounded", isGrounded);
         animator.SetFloat("VerticalSpeed", rb.linearVelocity.y);
 
-        rb.linearVelocity = new Vector2 (moveInput*moveSpeed, rb.linearVelocityY);
+        rb.linearVelocity = new Vector2(moveInput * moveSpeed, rb.linearVelocityY);
 
         if (Input.GetKeyDown(KeyCode.Space) && isGrounded && !IsAttackPlaying())
         {
@@ -36,6 +36,10 @@ public class PlayerBovement : MonoBehaviour
             isGrounded && !IsAttackPlaying())
         {
             animator.SetTrigger("Attack");
+        }
+        if (Input.GetKeyDown(KeyCode.F1))
+        {
+            Reset();
         }
     }
 
@@ -62,5 +66,25 @@ public class PlayerBovement : MonoBehaviour
 
         return false;
     }
+
+    private void Reset()
+    {
+        UnityEngine.SceneManagement.SceneManager.LoadScene("SampleScene");
+    }
+
+    /*
+      private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.tag == "Damage")
+        {
+            Debug.Log(health);
+            health -= 1;
+            if (health <= 0)
+            {
+                Reset();
+            }
+        }
+    }
+    */
 
 }
